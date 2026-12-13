@@ -1,0 +1,10 @@
+| Action | Owner | Deadline |
+|--------|-------|----------|
+| Send Helena a clear quantity proposal: 1,500 units for launch, with 300 additional units delivered one week after launch; explain that 2,000 units cannot be delivered for launch. | You (Project Manager) | Within the next few days |
+| Call Helena to address her concerns and confirm whether she accepts the proposed delivery plan. | You (Project Manager) | Within the next few days |
+| Confirm the exact quantity and transport plan with Aiko, including the separate delivery of 300 extra globes if accepted. | You (Project Manager) | Within 4 days |
+| Send Marek a short AUBE status update covering progress, risks, and recommendations. | You (Project Manager) | Before the management meeting in 2 days, at 9:00 |
+| Complete and send the 3 matt brass renders. | Sofia Reyes | Within 3 days |
+| Prepare the 3 matt brass prototypes. | Thomas Petit | Within 9 days |
+| Confirm with Helena the packaging artwork deadline and whether client approval is required before printing. | You (Project Manager) | Before Sofia finalises the packaging files |
+| Update the packaging artwork with the new Bazar Betelgeuse logo, using the new brand guidelines. | Sofia Reyes | Before the confirmed packaging/printing deadline |
